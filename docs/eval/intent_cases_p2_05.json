@@ -1,0 +1,22 @@
+[
+  { "question": "国家助学金的申请条件是什么？", "expected": "POLICY_QA" },
+  { "question": "助学金一等和二等的资助标准是多少？", "expected": "POLICY_QA" },
+  { "question": "家庭经济困难认定分为哪几档？", "expected": "POLICY_QA" },
+  { "question": "国家助学金政策适用于哪些学生？", "expected": "POLICY_QA" },
+  { "question": "国家助学金怎么申请？", "expected": "PROCESS_APPLY" },
+  { "question": "我想办理助学贷款，流程是什么？", "expected": "PROCESS_APPLY" },
+  { "question": "在哪里提交助学金申请？", "expected": "PROCESS_APPLY" },
+  { "question": "休学手续应该怎么办理？", "expected": "PROCESS_APPLY" },
+  { "question": "申请助学金需要准备哪些材料？", "expected": "MATERIAL_PREP" },
+  { "question": "家庭经济困难认定需要哪些证明材料？", "expected": "MATERIAL_PREP" },
+  { "question": "助学金申请表格在哪里下载？", "expected": "MATERIAL_PREP" },
+  { "question": "请列一份助学金材料清单。", "expected": "MATERIAL_PREP" },
+  { "question": "我的助学金申请审批到哪一步了？", "expected": "PROGRESS_QUERY" },
+  { "question": "助学贷款审核结果出来了吗？", "expected": "PROGRESS_QUERY" },
+  { "question": "我的申请通过了吗？", "expected": "PROGRESS_QUERY" },
+  { "question": "助学金申请状态怎么查询？", "expected": "PROGRESS_QUERY" },
+  { "question": "你好，你能做什么？", "expected": "OTHER" },
+  { "question": "谢谢你的帮助", "expected": "OTHER" },
+  { "question": "今天重庆天气怎么样？", "expected": "OTHER" },
+  { "question": "帮我写一首诗", "expected": "OTHER" }
+]

@@ -1,0 +1,198 @@
+{
+  "batchNo": "P1-11-20261209145329",
+  "caseCount": 12,
+  "k": 5,
+  "evaluatedAt": "2026-12-09T14:53:44",
+  "strategies": [
+    {
+      "scheme": "VECTOR_ONLY",
+      "recallAt1": 0.8333333333333334,
+      "recallAt3": 0.9166666666666666,
+      "recallAtK": 1,
+      "mrr": 0.8958333333333334,
+      "avgLatencyMs": 473.6666666666667
+    },
+    {
+      "scheme": "BM25_ONLY",
+      "recallAt1": 0.75,
+      "recallAt3": 0.75,
+      "recallAtK": 1,
+      "mrr": 0.8083333333333332,
+      "avgLatencyMs": 87.75
+    },
+    {
+      "scheme": "HYBRID_RRF",
+      "recallAt1": 0.75,
+      "recallAt3": 0.9166666666666666,
+      "recallAtK": 1,
+      "mrr": 0.85,
+      "avgLatencyMs": 0.4166666666666667
+    },
+    {
+      "scheme": "HYBRID_RERANK",
+      "recallAt1": 0.75,
+      "recallAt3": 0.9166666666666666,
+      "recallAtK": 1,
+      "mrr": 0.8402777777777777,
+      "avgLatencyMs": 672.0833333333334
+    }
+  ],
+  "cases": [
+    {
+      "caseId": 1,
+      "question": "国家助学金是用来做什么的？",
+      "expectedChunkIds": [
+        17
+      ],
+      "firstRelevantRanks": {
+        "VECTOR_ONLY": 1,
+        "BM25_ONLY": 1,
+        "HYBRID_RRF": 1,
+        "HYBRID_RERANK": 1
+      }
+    },
+    {
+      "caseId": 2,
+      "question": "哪些学生可以申请国家助学金？",
+      "expectedChunkIds": [
+        18
+      ],
+      "firstRelevantRanks": {
+        "VECTOR_ONLY": 1,
+        "BM25_ONLY": 4,
+        "HYBRID_RRF": 2,
+        "HYBRID_RERANK": 3
+      }
+    },
+    {
+      "caseId": 3,
+      "question": "申请国家助学金前需要完成什么认定？",
+      "expectedChunkIds": [
+        18
+      ],
+      "firstRelevantRanks": {
+        "VECTOR_ONLY": 2,
+        "BM25_ONLY": 4,
+        "HYBRID_RRF": 2,
+        "HYBRID_RERANK": 2
+      }
+    },
+    {
+      "caseId": 4,
+      "question": "家庭经济困难认定结果分为哪几档？",
+      "expectedChunkIds": [
+        19
+      ],
+      "firstRelevantRanks": {
+        "VECTOR_ONLY": 1,
+        "BM25_ONLY": 1,
+        "HYBRID_RRF": 1,
+        "HYBRID_RERANK": 1
+      }
+    },
+    {
+      "caseId": 5,
+      "question": "特别困难认定对应哪一等国家助学金？",
+      "expectedChunkIds": [
+        19
+      ],
+      "firstRelevantRanks": {
+        "VECTOR_ONLY": 1,
+        "BM25_ONLY": 1,
+        "HYBRID_RRF": 1,
+        "HYBRID_RERANK": 1
+      }
+    },
+    {
+      "caseId": 6,
+      "question": "国家助学金评审多久进行一次？",
+      "expectedChunkIds": [
+        20
+      ],
+      "firstRelevantRanks": {
+        "VECTOR_ONLY": 1,
+        "BM25_ONLY": 1,
+        "HYBRID_RRF": 1,
+        "HYBRID_RERANK": 1
+      }
+    },
+    {
+      "caseId": 7,
+      "question": "学生通过什么平台提交国家助学金申请？",
+      "expectedChunkIds": [
+        20
+      ],
+      "firstRelevantRanks": {
+        "VECTOR_ONLY": 1,
+        "BM25_ONLY": 1,
+        "HYBRID_RRF": 1,
+        "HYBRID_RERANK": 1
+      }
+    },
+    {
+      "caseId": 8,
+      "question": "国家助学金申请经过哪些审核环节？",
+      "expectedChunkIds": [
+        20
+      ],
+      "firstRelevantRanks": {
+        "VECTOR_ONLY": 1,
+        "BM25_ONLY": 1,
+        "HYBRID_RRF": 1,
+        "HYBRID_RERANK": 1
+      }
+    },
+    {
+      "caseId": 9,
+      "question": "国家助学金一等资助标准是多少钱？",
+      "expectedChunkIds": [
+        21
+      ],
+      "firstRelevantRanks": {
+        "VECTOR_ONLY": 1,
+        "BM25_ONLY": 1,
+        "HYBRID_RRF": 1,
+        "HYBRID_RERANK": 1
+      }
+    },
+    {
+      "caseId": 10,
+      "question": "国家助学金二等和三等的资助标准是多少？",
+      "expectedChunkIds": [
+        21
+      ],
+      "firstRelevantRanks": {
+        "VECTOR_ONLY": 1,
+        "BM25_ONLY": 1,
+        "HYBRID_RRF": 1,
+        "HYBRID_RERANK": 1
+      }
+    },
+    {
+      "caseId": 11,
+      "question": "国家助学金评审办法什么时候开始施行？",
+      "expectedChunkIds": [
+        21
+      ],
+      "firstRelevantRanks": {
+        "VECTOR_ONLY": 4,
+        "BM25_ONLY": 5,
+        "HYBRID_RRF": 5,
+        "HYBRID_RERANK": 4
+      }
+    },
+    {
+      "caseId": 12,
+      "question": "国家助学金评审工作依据的上级文件是什么？",
+      "expectedChunkIds": [
+        16
+      ],
+      "firstRelevantRanks": {
+        "VECTOR_ONLY": 1,
+        "BM25_ONLY": 1,
+        "HYBRID_RRF": 1,
+        "HYBRID_RERANK": 1
+      }
+    }
+  ]
+}

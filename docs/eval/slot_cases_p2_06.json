@@ -1,0 +1,18 @@
+[
+  { "question": "我是计算机科学与工程学院2023级本科生，家庭经济特别困难", "expected": { "grade": "2023级", "college": "计算机科学与工程学院", "difficultyLevel": "特别困难" } },
+  { "question": "外国语学院2024级学生，一般困难", "expected": { "grade": "2024级", "college": "外国语学院", "difficultyLevel": "一般困难" } },
+  { "question": "我2022级的，在读", "expected": { "grade": "2022级", "enrollmentStatus": "在读" } },
+  { "question": "办理病假，3月1日至3月5日", "expected": { "leaveType": "病假", "timeRange": "3月1日至3月5日" } },
+  { "question": "事假，2026年12月10日到2026年12月12日", "expected": { "leaveType": "事假", "timeRange": "2026年12月10日到2026年12月12日" } },
+  { "question": "我想申请休学", "expected": { "enrollmentStatus": "休学" } },
+  { "question": "保留学籍怎么办", "expected": { "enrollmentStatus": "保留学籍" } },
+  { "question": "我是2021级的研究生，特别困难", "expected": { "grade": "2021级", "difficultyLevel": "特别困难" } },
+  { "question": "管理学院2023级，家庭困难", "expected": { "grade": "2023级", "college": "管理学院", "difficultyLevel": "困难" } },
+  { "question": "数学与统计学院的学生，在读", "expected": { "college": "数学与统计学院", "enrollmentStatus": "在读" } },
+  { "question": "请婚假，5月1日到5月7日", "expected": { "leaveType": "婚假", "timeRange": "5月1日到5月7日" } },
+  { "question": "我是2024级新生，计算机学院", "expected": { "grade": "2024级", "college": "计算机学院" } },
+  { "question": "产假从7月1日至10月1日", "expected": { "leaveType": "产假", "timeRange": "7月1日至10月1日" } },
+  { "question": "一般困难认定，2022级", "expected": { "grade": "2022级", "difficultyLevel": "一般困难" } },
+  { "question": "我在读大三，想申请助学金", "expected": { "enrollmentStatus": "在读", "grade": null } },
+  { "question": "经济困难学生，2023级，软件学院", "expected": { "grade": "2023级", "college": "软件学院", "difficultyLevel": "困难" } }
+]

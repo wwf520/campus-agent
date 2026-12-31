@@ -1,0 +1,403 @@
+{
+  "batchNo" : "P5-02-20261210104621",
+  "caseCount" : 12,
+  "generatedAt" : "2026-12-10T10:48:40",
+  "elapsedMs" : 138764,
+  "cases" : [ {
+    "caseId" : 1,
+    "question" : "国家助学金是用来做什么的？",
+    "schemes" : {
+      "LLM_ONLY" : {
+        "retrievalHit" : null,
+        "citationCorrect" : false,
+        "nonRefusal" : false,
+        "latencyMs" : 5502,
+        "answerSnippet" : "知识库暂无明确规定；以下仅为通用信息，具体以学校当年通知为准：\n\n- **国家助学金通常用于资助家庭经济困难的全日制本专科在校学生**，帮助其解决在校期间的基本生活支出，保障正常学习和生活。\n- 它一般侧重于**助困**，不等同于奖励优秀的奖学金，也不等同于助学贷款或学费减免。\n- 具体发放标准、分档金额、使用限制和发放方式，各校可能不同。\n\n建议你联系**辅导员或学生资助中心**，确认本校国家助学金的用途规定、评审条件和发放安排。"
+      },
+      "RAG_VECTOR" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 2164,
+        "answerSnippet" : "国家助学金主要用于资助**家庭经济困难的全日制本专科在校学生**，帮助他们顺利完成学业 [第二条]。  \n申请学生须具有我校正式学籍，并已完成本学年家庭经济困难认定 [第三条]。"
+      },
+      "RAG_HYBRID" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1843,
+        "answerSnippet" : "国家助学金用于资助**家庭经济困难的全日制本专科在校学生**，帮助其顺利完成学业。[第二条]"
+      },
+      "RAG_HYBRID_TOOLS" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1779,
+        "answerSnippet" : "国家助学金用于资助**家庭经济困难的全日制本专科在校学生**，帮助其顺利完成学业 [第二条]。\n\n如需申请，通常按学年进行，可通过“智办校园”平台提交申请，经学院初审、学校复审、公示后确定拟资助名单 [第五条]。"
+      }
+    }
+  }, {
+    "caseId" : 2,
+    "question" : "哪些学生可以申请国家助学金？",
+    "schemes" : {
+      "LLM_ONLY" : {
+        "retrievalHit" : null,
+        "citationCorrect" : false,
+        "nonRefusal" : false,
+        "latencyMs" : 4221,
+        "answerSnippet" : "知识库暂无明确规定，以下仅为一般性说明，依据可能不完整，具体以学校当年通知为准：\n\n- **本专科生国家助学金**通常面向全日制在校本专科生（含预科、高职等）中经学校认定的**家庭经济困难学生**。\n- **研究生国家助学金**通常面向纳入国家研究生招生计划的全日制研究生，具体覆盖范围和排除情形（如是否有固定工资收入等）按当年政策执行。\n- 一般还需满足学籍、在校状态、家庭经济困难认定等条件，并按学校流程申请、评议和公示。\n\n建议你联系**辅导员**或**学生资助中心**，确认你所在学校、学段和当年的具体申请条件与材料。"
+      },
+      "RAG_VECTOR" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 3126,
+        "answerSnippet" : "- 具有我校正式学籍的全日制本专科在校学生，且已完成本学年家庭经济困难认定，可以申请 [第三条]。  \n- 国家助学金面向家庭经济困难的全日制本专科在校学生，用于帮助其顺利完成学业 [第二条]。  \n- 家庭经济困难认定结果为特别困难、困难、一般困难的学生，分别具备国家助学金一等、二等、三等申请资格 [第四条]。  \n- 符合条件的学生按学年通过“智办校园”平台提交申请，经学院初审、学校复审、公示后确定拟资助名单 [第五条]。"
+      },
+      "RAG_HYBRID" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 2835,
+        "answerSnippet" : "符合以下条件的学生可以申请国家助学金：\n\n1. 具有我校正式学籍的全日制本专科在校学生 [第三条]；\n2. 已完成本学年家庭经济困难认定 [第三条]；\n3. 家庭经济困难认定结果为特别困难、困难或一般困难，分别对应国家助学金一等、二等、三等申请资格 [第四条]。\n\n国家助学金用于资助家庭经济困难的全日制本专科在校学生 [第二条]。符合条件的学生应按学年通过“智办校园”平台提交申请，经学院初审、学校复审、公示后确定拟资助名单 [第五条]。"
+      },
+      "RAG_HYBRID_TOOLS" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 3846,
+        "answerSnippet" : "符合以下条件的学生可以申请国家助学金：\n\n1. **具有我校正式学籍**，且为**全日制本专科在校学生**。[第三条]  \n2. **家庭经济困难**，并须**已完成本学年家庭经济困难认定**。[第二条][第三条]  \n3. 按学年通过**智办校园平台提交申请**，经学院初审、学校复审、公示后确定拟资助名单。[第五条]\n\n办理提示：平台可办理“国家助学金申请”，线上可办，办理时限为**15个工作日**。"
+      }
+    }
+  }, {
+    "caseId" : 3,
+    "question" : "申请国家助学金前需要完成什么认定？",
+    "schemes" : {
+      "LLM_ONLY" : {
+        "retrievalHit" : null,
+        "citationCorrect" : false,
+        "nonRefusal" : false,
+        "latencyMs" : 3583,
+        "answerSnippet" : "知识库暂无明确规定，以下仅为一般性流程，具体以学校通知为准：\n\n1. **先完成“家庭经济困难学生认定”**：国家助学金通常要求申请前先通过家庭经济困难认定，取得相应困难等级或资格。  \n2. **按要求提交认定材料**：一般包括家庭经济困难认定申请表、个人说明及相关佐证材料，具体清单以学校通知为准。  \n3. **完成认定程序**：通常需经班级评议、院系审核、公示等环节，具体流程各校可能不同。  \n4. **认定通过后再申请国家助学金**：按学校发布的助学金申请通知填写申请、提交材料并参加审核。\n\n因知识库暂无明确规定，建议尽快联系**辅导员或学生资助中心**确认本校认定时间、材料和流程，避"
+      },
+      "RAG_VECTOR" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1657,
+        "answerSnippet" : "申请国家助学金前，须先完成**本学年家庭经济困难认定** [第三条]。  \n认定结果分为特别困难、困难、一般困难三档，分别对应国家助学金一等、二等、三等申请资格 [第四条]。"
+      },
+      "RAG_HYBRID" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1503,
+        "answerSnippet" : "申请国家助学金前，须先完成**本学年家庭经济困难认定** [第三条]。\n\n认定结果分为三档，并对应国家助学金申请资格：\n- **特别困难**：对应一等申请资格 [第四条]\n- **困难**：对应二等申请资格 [第四条]\n- **一般困难**：对应三等申请资格 [第四条]"
+      },
+      "RAG_HYBRID_TOOLS" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 2260,
+        "answerSnippet" : "申请国家助学金前，须完成**本学年家庭经济困难认定**；只有已完成认定的学生才符合申请条件 [第三条]。认定结果分为特别困难、困难、一般困难三档，分别对应国家助学金一等、二等、三等申请资格 [第四条]。\n\n完成认定后，再通过“智办校园”平台提交国家助学金申请 [第五条]。"
+      }
+    }
+  }, {
+    "caseId" : 4,
+    "question" : "家庭经济困难认定结果分为哪几档？",
+    "schemes" : {
+      "LLM_ONLY" : {
+        "retrievalHit" : null,
+        "citationCorrect" : false,
+        "nonRefusal" : false,
+        "latencyMs" : 2290,
+        "answerSnippet" : "知识库暂无明确规定，无法确认“家庭经济困难认定结果”具体分为哪几档。  \n建议：  \n1. 查看学校《学生资助管理办法》或家庭经济困难认定通知中的分档说明；  \n2. 联系辅导员或学生资助中心确认本校具体分档及认定标准；  \n3. 以学校正式文件为准，避免依据非官方信息判断。"
+      },
+      "RAG_VECTOR" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1566,
+        "answerSnippet" : "家庭经济困难认定结果分为三档 [第四条]：\n\n1. 特别困难，对应国家助学金一等申请资格 [第四条]；\n2. 困难，对应国家助学金二等申请资格 [第四条]；\n3. 一般困难，对应国家助学金三等申请资格 [第四条]。"
+      },
+      "RAG_HYBRID" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1157,
+        "answerSnippet" : "家庭经济困难认定结果分为三档：\n\n- 特别困难\n- 困难\n- 一般困难\n\n分别对应国家助学金一等、二等、三等申请资格。[第四条]"
+      },
+      "RAG_HYBRID_TOOLS" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1741,
+        "answerSnippet" : "家庭经济困难认定结果分为以下三档：\n\n1. **特别困难**：对应国家助学金一等申请资格 [第四条]\n2. **困难**：对应国家助学金二等申请资格 [第四条]\n3. **一般困难**：对应国家助学金三等申请资格 [第四条]"
+      }
+    }
+  }, {
+    "caseId" : 5,
+    "question" : "特别困难认定对应哪一等国家助学金？",
+    "schemes" : {
+      "LLM_ONLY" : {
+        "retrievalHit" : null,
+        "citationCorrect" : false,
+        "nonRefusal" : false,
+        "latencyMs" : 2679,
+        "answerSnippet" : "- **知识库暂无明确规定**，无法根据现有检索结果确认“特别困难”具体对应哪一等国家助学金。  \n- 按通用做法，**特别困难认定通常对应国家助学金的最高档（一般称一等）**，但各校分档名称、金额和对应关系可能不同，依据可能不完整。  \n- 建议你**联系辅导员或学生资助中心**，以本校当年国家助学金评审办法为准。"
+      },
+      "RAG_VECTOR" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1589,
+        "answerSnippet" : "特别困难认定对应**国家助学金一等申请资格**。[第四条]\n\n如需申请，请确认已完成本学年家庭经济困难认定。[第三条]"
+      },
+      "RAG_HYBRID" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1358,
+        "answerSnippet" : "特别困难认定对应**国家助学金一等**的申请资格 [第四条]。"
+      },
+      "RAG_HYBRID_TOOLS" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1612,
+        "answerSnippet" : "特别困难认定对应**国家助学金一等申请资格**。[第四条]\n\n如需申请，可通过“智办校园”平台提交国家助学金申请，国家助学金按学年评审。[第五条]"
+      }
+    }
+  }, {
+    "caseId" : 6,
+    "question" : "国家助学金评审多久进行一次？",
+    "schemes" : {
+      "LLM_ONLY" : {
+        "retrievalHit" : null,
+        "citationCorrect" : false,
+        "nonRefusal" : false,
+        "latencyMs" : 2761,
+        "answerSnippet" : "知识库暂无明确规定，以下为通用情况，具体以学校通知为准：\n\n- 国家助学金通常**按学年申请和评审，每学年进行一次**，一般安排在秋季学期。\n- 具体评审时间、批次和材料要求由各学校学生资助中心/学院安排。\n- 建议联系**辅导员或学生资助中心**确认本校当学年的评审通知和时间节点。"
+      },
+      "RAG_VECTOR" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1618,
+        "answerSnippet" : "国家助学金评审**按学年进行**，即原则上**每学年评审一次**。学生需通过智办校园平台提交申请，经学院初审、学校复审、公示后确定拟资助名单。[第五条]"
+      },
+      "RAG_HYBRID" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1659,
+        "answerSnippet" : "国家助学金评审**按学年进行**，即一般每学年评审一次；学生需通过智办校园平台提交申请，经学院初审、学校复审、公示后确定拟资助名单。[第五条]"
+      },
+      "RAG_HYBRID_TOOLS" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1556,
+        "answerSnippet" : "国家助学金评审**按学年进行**，即**每学年评审一次**。[第五条]"
+      }
+    }
+  }, {
+    "caseId" : 7,
+    "question" : "学生通过什么平台提交国家助学金申请？",
+    "schemes" : {
+      "LLM_ONLY" : {
+        "retrievalHit" : null,
+        "citationCorrect" : false,
+        "nonRefusal" : false,
+        "latencyMs" : 2776,
+        "answerSnippet" : "知识库暂无明确规定，无法确认你校国家助学金申请的具体提交平台。\n\n建议按以下方式处理：\n1. 先查看学校学生工作处/学生资助中心发布的当年度国家助学金申请通知，以通知中的平台入口为准。\n2. 登录学校统一身份认证后的“学生资助系统/学工系统/校园门户”查找申请入口；不同学校平台名称可能不同。\n3. 若仍无法找到入口，请联系辅导员或学生资助中心确认，避免通过非官方渠道提交材料。\n\n以上为通用建议，具体平台请以你校官方通知为准。"
+      },
+      "RAG_VECTOR" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1030,
+        "answerSnippet" : "学生通过“智办校园”平台提交国家助学金申请 [第五条]。"
+      },
+      "RAG_HYBRID" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1243,
+        "answerSnippet" : "学生需通过“智办校园”平台提交国家助学金申请。[第五条]"
+      },
+      "RAG_HYBRID_TOOLS" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1379,
+        "answerSnippet" : "学生需通过 **“智办校园”平台**提交国家助学金申请 [第五条]。  \n申请按学年进行，提交后经学院初审、学校复审、公示后确定拟资助名单 [第五条]。"
+      }
+    }
+  }, {
+    "caseId" : 8,
+    "question" : "国家助学金申请经过哪些审核环节？",
+    "schemes" : {
+      "LLM_ONLY" : {
+        "retrievalHit" : null,
+        "citationCorrect" : false,
+        "nonRefusal" : true,
+        "latencyMs" : 3977,
+        "answerSnippet" : "知识库暂无国家助学金申请审核环节的明确规定，以下仅为高校常见流程，依据可能不完整，具体请以学校当年通知为准：\n\n1. **学生申请**：按通知提交申请表、家庭经济困难相关证明材料等。\n2. **班级/年级初评**：由班级评议小组或辅导员组织民主评议、材料初审。\n3. **院系审核**：院系学生资助工作小组复核材料、确定初评名单并公示。\n4. **学校复核/评审**：学生资助管理中心或评审委员会复核院系名单及材料。\n5. **学校审定与公示**：学校资助工作领导小组审定，按规定进行全校公示。\n6. **异议处理与上报发放**：公示期内有异议可向辅导员或学生资助中心反映；无异议后按程序上报备案并组"
+      },
+      "RAG_VECTOR" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1591,
+        "answerSnippet" : "国家助学金申请审核环节如下：\n\n1. 学生通过“智办校园”平台提交申请。[第五条]\n2. 学院进行初审。[第五条]\n3. 学校进行复审。[第五条]\n4. 公示后确定拟资助名单。[第五条]"
+      },
+      "RAG_HYBRID" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 2110,
+        "answerSnippet" : "国家助学金申请审核环节如下：\n\n1. 学生通过智办校园平台提交申请 [第五条]；\n2. 学院进行初审 [第五条]；\n3. 学校进行复审 [第五条]；\n4. 复审后进行公示 [第五条]；\n5. 公示后确定拟资助名单 [第五条]。"
+      },
+      "RAG_HYBRID_TOOLS" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1935,
+        "answerSnippet" : "国家助学金申请按学年进行，审核环节如下：\n\n1. 学生在“智办校园”平台提交申请；\n2. 学院进行初审；\n3. 学校进行复审；\n4. 公示后确定拟资助名单。\n\n该事项可线上办理，办理时限为15个工作日。[第五条]"
+      }
+    }
+  }, {
+    "caseId" : 9,
+    "question" : "国家助学金一等资助标准是多少钱？",
+    "schemes" : {
+      "LLM_ONLY" : {
+        "retrievalHit" : null,
+        "citationCorrect" : false,
+        "nonRefusal" : false,
+        "latencyMs" : 4477,
+        "answerSnippet" : "知识库暂无明确规定，无法据此确认你校“国家助学金一等”的具体金额。\n\n- 国家助学金通常由各高校按政策分档确定，**没有全国统一的“一等”固定金额**。\n- 通用参考：本专科国家助学金设有平均资助标准，具体分档和金额以学校当年评审通知为准；不同地区、学校可能不同。\n- 建议你直接联系**辅导员**或**学生资助中心**，确认本校一等助学金标准及申请档次。\n\n请勿以非本校通知中的金额作为最终依据。"
+      },
+      "RAG_VECTOR" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 3232,
+        "answerSnippet" : "国家助学金一等资助标准为：**每生每年 4300 元**，按学期发放。[第六条]\n\n注：该办法自 **2026年9月1日** 起施行。[第六条]"
+      },
+      "RAG_HYBRID" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 2740,
+        "answerSnippet" : "国家助学金一等资助标准为：**每生每年 4300 元，按学期发放** [第六条]。\n\n注：该办法自 **2026 年 9 月 1 日** 起施行 [第六条]。"
+      },
+      "RAG_HYBRID_TOOLS" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 3039,
+        "answerSnippet" : "国家助学金一等资助标准为**每生每年 4300 元**，按学期发放[第六条]。"
+      }
+    }
+  }, {
+    "caseId" : 10,
+    "question" : "国家助学金二等和三等的资助标准是多少？",
+    "schemes" : {
+      "LLM_ONLY" : {
+        "retrievalHit" : null,
+        "citationCorrect" : false,
+        "nonRefusal" : false,
+        "latencyMs" : 3914,
+        "answerSnippet" : "知识库暂无明确规定，无法确认你所在学校国家助学金二等、三等的具体资助标准。\n\n- 国家助学金通常由各省、各高校在政策框架内分档确定，**不同学校、不同年份的二等/三等金额可能不同**。\n- 不建议直接套用网络上的通用金额，应以你校当年发布的**国家助学金评审通知**为准。\n- 可执行：联系**辅导员**或**学生资助中心**，询问本学年国家助学金的“分档标准、各档金额、申请条件”。\n- 也可查看学校学生资助管理中心官网/公众号发布的当学年评审办法。"
+      },
+      "RAG_VECTOR" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1524,
+        "answerSnippet" : "国家助学金资助标准为[第六条]：\n- 二等：每生每年 **3300 元**\n- 三等：每生每年 **2300 元**\n\n以上标准按学期发放。[第六条]"
+      },
+      "RAG_HYBRID" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1708,
+        "answerSnippet" : "国家助学金资助标准为：\n- 二等：每生每年 **3300 元**；\n- 三等：每生每年 **2300 元**。\n\n以上资助按学期发放，本办法自 **2026年9月1日** 起施行。[第六条]"
+      },
+      "RAG_HYBRID_TOOLS" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1581,
+        "answerSnippet" : "国家助学金资助标准为每生每年：\n\n- 二等：3300 元 [第六条]\n- 三等：2300 元 [第六条]\n\n上述资助按学期发放，本办法自 2026 年 9 月 1 日起施行。 [第六条]"
+      }
+    }
+  }, {
+    "caseId" : 11,
+    "question" : "国家助学金评审办法什么时候开始施行？",
+    "schemes" : {
+      "LLM_ONLY" : {
+        "retrievalHit" : null,
+        "citationCorrect" : false,
+        "nonRefusal" : false,
+        "latencyMs" : 1921,
+        "answerSnippet" : "知识库暂无明确规定，无法确认“国家助学金评审办法”的具体施行时间。\n\n建议：\n1. 查阅学校学生资助中心发布的正式评审办法文件，查看文末“施行日期”或“自发布之日起施行”等表述；\n2. 联系辅导员或学生资助中心核实；\n3. 若你指的是某一学校/地方的具体办法，请提供文件全称，以便进一步判断。"
+      },
+      "RAG_VECTOR" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1186,
+        "answerSnippet" : "《国家助学金评审办法》自 **2026年9月1日** 起施行。[第六条]"
+      },
+      "RAG_HYBRID" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1207,
+        "answerSnippet" : "国家助学金评审办法自 **2026年9月1日** 起施行。[第六条]"
+      },
+      "RAG_HYBRID_TOOLS" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1539,
+        "answerSnippet" : "《明德大学国家助学金评审办法（2026年修订）》自 **2026年9月1日** 起施行。[第六条]"
+      }
+    }
+  }, {
+    "caseId" : 12,
+    "question" : "国家助学金评审工作依据的上级文件是什么？",
+    "schemes" : {
+      "LLM_ONLY" : {
+        "retrievalHit" : null,
+        "citationCorrect" : false,
+        "nonRefusal" : false,
+        "latencyMs" : 4565,
+        "answerSnippet" : "知识库暂无明确规定，无法直接给出你校国家助学金评审所依据的上级文件原文。\n\n通用参考（依据可能不完整，仅供谨慎参考）：\n- 国家助学金评审通常依据财政部、教育部等印发的《学生资助资金管理办法》（如财教〔2021〕310号）及省级教育、财政部门相关通知；\n- 具体评审还以学校当年国家助学金评审通知、本校学生资助管理办法为准；\n- 涉及家庭经济困难认定的，常参考家庭经济困难学生认定相关文件。\n\n建议你联系辅导员或学生资助中心，索取本校现行《国家助学金评审办法》及上级依据文件原文，以正式文件为准。"
+      },
+      "RAG_VECTOR" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1248,
+        "answerSnippet" : "国家助学金评审工作依据的上级文件是《学生资助资金管理办法》等有关规定 [第一条]。"
+      },
+      "RAG_HYBRID" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 1233,
+        "answerSnippet" : "国家助学金评审工作依据的上级文件为《学生资助资金管理办法》等有关规定，并结合学校实际制定本办法。[第一条]"
+      },
+      "RAG_HYBRID_TOOLS" : {
+        "retrievalHit" : true,
+        "citationCorrect" : true,
+        "nonRefusal" : true,
+        "latencyMs" : 2271,
+        "answerSnippet" : "国家助学金评审工作依据的上级文件是《学生资助资金管理办法》等有关规定 [第一条]。"
+      }
+    }
+  } ]
+}

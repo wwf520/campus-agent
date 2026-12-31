@@ -1,0 +1,172 @@
+{
+  "batch": "P2-07-20261209083622",
+  "total": 14,
+  "passed": 14,
+  "accuracy": 1,
+  "details": [
+    {
+      "name": "matchProcess",
+      "args": {
+        "query": "我想申请国家助学金"
+      },
+      "expect": "success",
+      "success": true,
+      "code": "OK",
+      "message": "匹配到 1 个可办理事项",
+      "ok": true
+    },
+    {
+      "name": "matchProcess",
+      "args": {
+        "query": "我要请假"
+      },
+      "expect": "success",
+      "success": true,
+      "code": "OK",
+      "message": "匹配到 1 个可办理事项",
+      "ok": true
+    },
+    {
+      "name": "checkEligibility",
+      "args": {
+        "itemCode": "NATIONAL_GRANT",
+        "grade": "2023级",
+        "college": "计算机科学与工程学院",
+        "difficultyLevel": "困难",
+        "enrollmentStatus": "在读"
+      },
+      "expect": "success",
+      "success": true,
+      "code": "OK",
+      "message": "资格校验通过，可进入材料准备与提交。",
+      "ok": true
+    },
+    {
+      "name": "checkEligibility",
+      "args": {
+        "itemCode": "NATIONAL_GRANT",
+        "grade": "2023级"
+      },
+      "expect": "failure-readable",
+      "success": false,
+      "code": "INVALID_ARGS",
+      "message": "资格校验缺少必要信息：困难等级，请补充后再试。",
+      "ok": true
+    },
+    {
+      "name": "getMaterialChecklist",
+      "args": {
+        "itemCode": "NATIONAL_GRANT"
+      },
+      "expect": "success",
+      "success": true,
+      "code": "OK",
+      "message": "“国家助学金申请”共需 3 项材料",
+      "ok": true
+    },
+    {
+      "name": "validateMaterials",
+      "args": {
+        "itemCode": "NATIONAL_GRANT",
+        "providedMaterials": "国家助学金申请表,家庭经济困难认定表,身份证复印件"
+      },
+      "expect": "success",
+      "success": true,
+      "code": "OK",
+      "message": "必需材料齐全，可以提交申请。",
+      "ok": true
+    },
+    {
+      "name": "validateMaterials",
+      "args": {
+        "itemCode": "NATIONAL_GRANT",
+        "providedMaterials": "国家助学金申请表"
+      },
+      "expect": "failure-readable",
+      "success": false,
+      "code": "INVALID_ARGS",
+      "message": "材料不完整，还缺：家庭经济困难认定表、身份证复印件。",
+      "ok": true
+    },
+    {
+      "name": "prefillForm",
+      "args": {
+        "itemCode": "NATIONAL_GRANT",
+        "grade": "2023级",
+        "college": "计算机科学与工程学院",
+        "difficultyLevel": "困难"
+      },
+      "expect": "success",
+      "success": true,
+      "code": "OK",
+      "message": "表单预填完成，共 5 项，请在提交前核对。",
+      "ok": true
+    },
+    {
+      "name": "submitApplication",
+      "args": {
+        "itemCode": "NATIONAL_GRANT",
+        "formSummary": "申请2025-2026学年国家助学金"
+      },
+      "expect": "success",
+      "success": true,
+      "code": "OK",
+      "message": "提交成功：办件编号 AP202612091636224689，预计 2026-12-24 前办结。",
+      "ok": true
+    },
+    {
+      "name": "submitApplication",
+      "args": {
+        "itemCode": "NATIONAL_GRANT",
+        "formSummary": "重复提交"
+      },
+      "expect": "failure-readable",
+      "success": false,
+      "code": "DUPLICATE",
+      "message": "你已有“国家助学金申请”的进行中办件，请勿重复提交。",
+      "ok": true
+    },
+    {
+      "name": "queryProgress",
+      "args": {},
+      "expect": "success",
+      "success": true,
+      "code": "OK",
+      "message": "查询到最近 1 条办件",
+      "ok": true
+    },
+    {
+      "name": "queryProgress",
+      "args": {
+        "applicationId": "999999"
+      },
+      "expect": "failure-readable",
+      "success": false,
+      "code": "NOT_FOUND",
+      "message": "未找到办件：999999。",
+      "ok": true
+    },
+    {
+      "name": "getMaterialChecklist",
+      "args": {
+        "itemCode": "NOT_EXIST"
+      },
+      "expect": "failure-readable",
+      "success": false,
+      "code": "NOT_FOUND",
+      "message": "未找到事项：NOT_EXIST。",
+      "ok": true
+    },
+    {
+      "name": "matchProcess",
+      "args": {
+        "query": "外星人签证"
+      },
+      "expect": "failure-readable",
+      "success": false,
+      "code": "NOT_FOUND",
+      "message": "未匹配到可办理事项“外星人签证”。可尝试“国家助学金申请”“学生请假”等关键词。",
+      "ok": true
+    }
+  ]
+}

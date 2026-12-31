@@ -1,0 +1,29 @@
+target/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+node_modules/
+dist/
+
+logs/
+*.log
+
+.env
+.env.local
+.DS_Store
+
+# 运行时数据
+data/
+dump.rdb
+
+# 本地工具/编辑器数据
+.workbuddy/
+.commandcode/
+.qoder-office-*-locks/

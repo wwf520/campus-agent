@@ -1,0 +1,115 @@
+name: campus-agent
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: campus-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: campus_agent
+      TZ: Asia/Shanghai
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./db/schema_mysql.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ./db/schema_rbac_delta.sql:/docker-entrypoint-initdb.d/02_rbac_audit.sql:ro
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_0900_ai_ci
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-proot"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: campus-postgres
+    environment:
+      POSTGRES_PASSWORD: campus
+      POSTGRES_DB: campus_agent
+      TZ: Asia/Shanghai
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+      - ./db/schema_pgvector.sql:/docker-entrypoint-initdb.d/01_pgvector.sql:ro
+
+  redis:
+    image: redis:7-alpine
+    container_name: campus-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    command: redis-server --appendonly yes
+
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.15.3
+    container_name: campus-es
+    environment:
+      discovery.type: single-node
+      xpack.security.enabled: "false"
+      ES_JAVA_OPTS: "-Xms512m -Xmx512m"
+      TZ: Asia/Shanghai
+    ulimits:
+      memlock:
+        soft: -1
+        hard: -1
+    ports:
+      - "9200:9200"
+    volumes:
+      - es-data:/usr/share/elasticsearch/data
+    # IK 分词器需单独安装（见 README「ES 中文分词」），安装后重启本服务
+
+  minio:
+    image: minio/minio:latest
+    container_name: campus-minio
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: campusadmin
+      MINIO_ROOT_PASSWORD: CampusAdmin@2026
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - minio-data:/data
+
+  backend:
+    build: .
+    container_name: campus-backend
+    profiles: ["app"]
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    environment:
+      MYSQL_HOST: mysql
+      MYSQL_PORT: 3306
+      MYSQL_DB: campus_agent
+      MYSQL_USER: root
+      MYSQL_PASSWORD: root
+      REDIS_HOST: redis
+      JWT_SECRET: ${JWT_SECRET:-campus-agent-dev-secret-please-change-0123456789abcdef}
+      TZ: Asia/Shanghai
+    ports:
+      - "8080:8080"
+
+  frontend:
+    image: nginx:alpine
+    container_name: campus-frontend
+    profiles: ["app"]
+    depends_on:
+      - backend
+    volumes:
+      - ./frontend/dist:/usr/share/nginx/html:ro
+      - ./frontend/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    ports:
+      - "8081:80"
+
+volumes:
+  mysql-data:
+  pg-data:
+  redis-data:
+  es-data:
+  minio-data:

@@ -1,0 +1,121 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: campus-agent
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 25MB
+  datasource:
+    url: jdbc:mysql://${MYSQL_HOST:localhost}:${MYSQL_PORT:3306}/${MYSQL_DB:ca}?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: ${MYSQL_USER:root}
+    password: ${MYSQL_PASSWORD:123456}
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:}
+      timeout: 3s
+  jackson:
+    time-zone: Asia/Shanghai
+    date-format: yyyy-MM-dd HH:mm:ss
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    banner: false
+    db-config:
+      id-type: auto
+
+campus:
+  jwt:
+    secret: ${JWT_SECRET:campus-agent-dev-secret-please-change-0123456789abcdef}
+    issuer: campus-agent
+    expire-minutes: 120
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:5173}
+  admin-init:
+    enabled: ${ADMIN_INIT_ENABLED:true}
+  pg:
+    # 本机 PostgreSQL（含 pgvector 扩展，库内执行过 CREATE EXTENSION vector）
+    host: ${PG_HOST:localhost}
+    port: ${PG_PORT:5432}
+    database: ${PG_DATABASE:campus_agent}
+    username: ${PG_USER:postgres}
+    password: ${PG_PASSWORD:123456}
+    pool-size: ${PG_POOL_SIZE:5}
+  es:
+    # Elasticsearch 8（需安装 analysis-ik 分词插件），仅作关键词索引服务
+    uri: ${ES_URI:http://127.0.0.1:9200}
+    chunk-index: ${ES_CHUNK_INDEX:campus_kb_chunk}
+  minio:
+    # 报告 §2.3.2/§2.3.7：文件与模板存对象存储；未启用时降级本地 data/objects
+    enabled: ${MINIO_ENABLED:false}
+    endpoint: ${MINIO_ENDPOINT:http://localhost:9000}
+    access-key: ${MINIO_ACCESS_KEY:campusadmin}
+    secret-key: ${MINIO_SECRET_KEY:CampusAdmin@2026}
+    bucket: ${MINIO_BUCKET:campus-files}
+    local-dir: ${MINIO_LOCAL_DIR:data/objects}
+  guard:
+    # P2-08 三层幻觉抑制：检索相关性拒答阈值
+    enabled: ${GUARD_ENABLED:true}
+    min-rerank-score: ${GUARD_MIN_RERANK:0.05}
+    min-vector-score: ${GUARD_MIN_VECTOR:0.35}
+    min-bm25-score: ${GUARD_MIN_BM25:3.0}
+  retrieval:
+    # P1-07 混合召回：向量 TopN + BM25 TopN → RRF → 重排
+    recall-size: ${RETRIEVAL_RECALL_SIZE:20}
+    rrf-k: ${RETRIEVAL_RRF_K:60}
+    rerank-candidates: ${RETRIEVAL_RERANK_CANDIDATES:20}
+    default-top-k: ${RETRIEVAL_TOP_K:5}
+    rerank:
+      # 百炼 gte-rerank（与 Embedding 共用 DASHSCOPE_API_KEY）；不可用时自动回退 RRF 顺序
+      enabled: ${RERANK_ENABLED:true}
+      base-url: ${RERANK_BASE_URL:https://dashscope.aliyuncs.com/api/v1/services/rerank/text-rerank/text-rerank}
+      api-key: ${DASHSCOPE_API_KEY:}
+      model: ${RERANK_MODEL:gte-rerank-v2}
+      max-doc-chars: 1000
+  ai:
+    # 报告 §2.3.3：DeepSeek / 通义千问 云端 + Ollama 本地降级，OpenAI 兼容接口切换
+    provider: ${AI_PROVIDER:deepseek}
+    deepseek:
+      base-url: ${DEEPSEEK_BASE_URL:https://api.deepseek.com/v1}
+      api-key: ${DEEPSEEK_API_KEY:}
+      chat-model: ${DEEPSEEK_MODEL:deepseek-chat}
+      temperature: 0.2
+    qwen:
+      base-url: ${QWEN_BASE_URL:https://dashscope.aliyuncs.com/compatible-mode/v1}
+      api-key: ${QWEN_API_KEY:}
+      chat-model: ${QWEN_MODEL:qwen-plus}
+      temperature: 0.2
+    ollama:
+      base-url: ${OLLAMA_BASE_URL:http://localhost:11434/v1}
+      api-key: ${OLLAMA_API_KEY:ollama}
+      chat-model: ${OLLAMA_MODEL:qwen2.5:7b}
+      temperature: 0.2
+    embedding:
+      # 阿里云百炼 text-embedding-v4（Qwen3-Embedding 系列，默认 1024 维，纯文本 RAG 首选）
+      # OpenAI 兼容接口；若换 tongyi-embedding-vision-flash 则维度改 768，并同步重建向量表
+      base-url: ${EMBEDDING_BASE_URL:https://dashscope.aliyuncs.com/compatible-mode/v1}
+      api-key: ${DASHSCOPE_API_KEY:}
+      model: ${EMBEDDING_MODEL:text-embedding-v4}
+      dimension: ${EMBEDDING_DIMENSION:1024}
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+logging:
+  level:
+    com.cqust.campus: info

@@ -1,0 +1,302 @@
+{
+  "batch": "P2-06-20261209081224",
+  "fieldAccuracy": 0.9696969696969697,
+  "fieldCorrect": 32,
+  "fieldTotal": 33,
+  "caseExact": 15,
+  "total": 16,
+  "details": [
+    {
+      "q": "我是计算机科学与工程学院2023级本科生，家庭经济特别困难",
+      "expected": {
+        "grade": "2023级",
+        "college": "计算机科学与工程学院",
+        "difficultyLevel": "特别困难"
+      },
+      "got": {
+        "grade": "2023级",
+        "college": "计算机科学与工程学院",
+        "difficultyLevel": "特别困难",
+        "leaveType": null,
+        "timeRange": null,
+        "enrollmentStatus": null,
+        "missing": []
+      },
+      "ok": true,
+      "fails": []
+    },
+    {
+      "q": "外国语学院2024级学生，一般困难",
+      "expected": {
+        "grade": "2024级",
+        "college": "外国语学院",
+        "difficultyLevel": "一般困难"
+      },
+      "got": {
+        "grade": "2024级",
+        "college": "外国语学院",
+        "difficultyLevel": "一般困难",
+        "leaveType": null,
+        "timeRange": null,
+        "enrollmentStatus": null,
+        "missing": []
+      },
+      "ok": true,
+      "fails": []
+    },
+    {
+      "q": "我2022级的，在读",
+      "expected": {
+        "grade": "2022级",
+        "enrollmentStatus": "在读"
+      },
+      "got": {
+        "grade": "2022级",
+        "college": null,
+        "difficultyLevel": null,
+        "leaveType": null,
+        "timeRange": null,
+        "enrollmentStatus": "在读",
+        "missing": []
+      },
+      "ok": true,
+      "fails": []
+    },
+    {
+      "q": "办理病假，3月1日至3月5日",
+      "expected": {
+        "leaveType": "病假",
+        "timeRange": "3月1日至3月5日"
+      },
+      "got": {
+        "grade": null,
+        "college": null,
+        "difficultyLevel": null,
+        "leaveType": "病假",
+        "timeRange": "3月1日至3月5日",
+        "enrollmentStatus": null,
+        "missing": []
+      },
+      "ok": true,
+      "fails": []
+    },
+    {
+      "q": "事假，2026年12月10日到2026年12月12日",
+      "expected": {
+        "leaveType": "事假",
+        "timeRange": "2026年12月10日到2026年12月12日"
+      },
+      "got": {
+        "grade": null,
+        "college": null,
+        "difficultyLevel": null,
+        "leaveType": "事假",
+        "timeRange": "2026年12月10日到2026年12月12日",
+        "enrollmentStatus": null,
+        "missing": []
+      },
+      "ok": true,
+      "fails": []
+    },
+    {
+      "q": "我想申请休学",
+      "expected": {
+        "enrollmentStatus": "休学"
+      },
+      "got": {
+        "grade": null,
+        "college": null,
+        "difficultyLevel": null,
+        "leaveType": null,
+        "timeRange": null,
+        "enrollmentStatus": "休学",
+        "missing": []
+      },
+      "ok": true,
+      "fails": []
+    },
+    {
+      "q": "保留学籍怎么办",
+      "expected": {
+        "enrollmentStatus": "保留学籍"
+      },
+      "got": {
+        "grade": null,
+        "college": null,
+        "difficultyLevel": null,
+        "leaveType": null,
+        "timeRange": null,
+        "enrollmentStatus": "保留学籍",
+        "missing": []
+      },
+      "ok": true,
+      "fails": []
+    },
+    {
+      "q": "我是2021级的研究生，特别困难",
+      "expected": {
+        "grade": "2021级",
+        "difficultyLevel": "特别困难"
+      },
+      "got": {
+        "grade": "2021级",
+        "college": null,
+        "difficultyLevel": "特别困难",
+        "leaveType": null,
+        "timeRange": null,
+        "enrollmentStatus": null,
+        "missing": []
+      },
+      "ok": true,
+      "fails": []
+    },
+    {
+      "q": "管理学院2023级，家庭困难",
+      "expected": {
+        "grade": "2023级",
+        "college": "管理学院",
+        "difficultyLevel": "困难"
+      },
+      "got": {
+        "grade": "2023级",
+        "college": "管理学院",
+        "difficultyLevel": "困难",
+        "leaveType": null,
+        "timeRange": null,
+        "enrollmentStatus": null,
+        "missing": []
+      },
+      "ok": true,
+      "fails": []
+    },
+    {
+      "q": "数学与统计学院的学生，在读",
+      "expected": {
+        "college": "数学与统计学院",
+        "enrollmentStatus": "在读"
+      },
+      "got": {
+        "grade": null,
+        "college": "数学与统计学院",
+        "difficultyLevel": null,
+        "leaveType": null,
+        "timeRange": null,
+        "enrollmentStatus": "在读",
+        "missing": []
+      },
+      "ok": true,
+      "fails": []
+    },
+    {
+      "q": "请婚假，5月1日到5月7日",
+      "expected": {
+        "leaveType": "婚假",
+        "timeRange": "5月1日到5月7日"
+      },
+      "got": {
+        "grade": null,
+        "college": null,
+        "difficultyLevel": null,
+        "leaveType": "婚假",
+        "timeRange": "5月1日到5月7日",
+        "enrollmentStatus": null,
+        "missing": []
+      },
+      "ok": true,
+      "fails": []
+    },
+    {
+      "q": "我是2024级新生，计算机学院",
+      "expected": {
+        "grade": "2024级",
+        "college": "计算机学院"
+      },
+      "got": {
+        "grade": "2024级",
+        "college": "计算机学院",
+        "difficultyLevel": null,
+        "leaveType": null,
+        "timeRange": null,
+        "enrollmentStatus": null,
+        "missing": []
+      },
+      "ok": true,
+      "fails": []
+    },
+    {
+      "q": "产假从7月1日至10月1日",
+      "expected": {
+        "leaveType": "产假",
+        "timeRange": "7月1日至10月1日"
+      },
+      "got": {
+        "grade": null,
+        "college": null,
+        "difficultyLevel": null,
+        "leaveType": "产假",
+        "timeRange": "7月1日至10月1日",
+        "enrollmentStatus": null,
+        "missing": []
+      },
+      "ok": true,
+      "fails": []
+    },
+    {
+      "q": "一般困难认定，2022级",
+      "expected": {
+        "grade": "2022级",
+        "difficultyLevel": "一般困难"
+      },
+      "got": {
+        "grade": "2022级",
+        "college": null,
+        "difficultyLevel": "一般困难",
+        "leaveType": null,
+        "timeRange": null,
+        "enrollmentStatus": null,
+        "missing": []
+      },
+      "ok": true,
+      "fails": []
+    },
+    {
+      "q": "我在读大三，想申请助学金",
+      "expected": {
+        "enrollmentStatus": "在读",
+        "grade": null
+      },
+      "got": {
+        "grade": null,
+        "college": null,
+        "difficultyLevel": null,
+        "leaveType": null,
+        "timeRange": null,
+        "enrollmentStatus": "在读",
+        "missing": []
+      },
+      "ok": true,
+      "fails": []
+    },
+    {
+      "q": "经济困难学生，2023级，软件学院",
+      "expected": {
+        "grade": "2023级",
+        "college": "软件学院",
+        "difficultyLevel": "困难"
+      },
+      "got": {
+        "grade": "2023级",
+        "college": "软件学院",
+        "difficultyLevel": null,
+        "leaveType": null,
+        "timeRange": null,
+        "enrollmentStatus": null,
+        "missing": []
+      },
+      "ok": false,
+      "fails": [
+        "difficultyLevel: null ≠ 困难"
+      ]
+    }
+  ]
+}
